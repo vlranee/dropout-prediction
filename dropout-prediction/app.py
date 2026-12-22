@@ -32,7 +32,8 @@ FEATURES = [
 
 @st.cache_resource
 def load_model():
-    return joblib.load("model/model.joblib")
+    base = Path(__file__).parent
+    return joblib.load(base / "model" / "model.joblib")
 
 
 def level(p):
